@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rice Shower Demo</title>
+  <link rel="stylesheet" href="riceshower_refactor_v2.css" />
+</head>
+
+<body>
+  <main class="phone">
+    <section id="hero1" class="heroSection">
+  <img class="heroImg" src="type_title.png" alt="">
+</section>
+
+<section id="hero2" class="heroSection">
+  <img class="heroImg" src="text_01.png" alt="">
+</section>
+
+<!-- 既にある米シャワー -->
+<div id="shower" class="shower" aria-hidden="true"></div>
+    
+    <div class="spacer"></div>
+
+    <!-- ScrollTrigger watches this element -->
+    <div id="machineTrigger" class="machineTrigger" aria-hidden="true"></div>
+
+    <!-- Fixed overlay objects -->
+    <div id="machine" class="machine" aria-hidden="true">
+     <img src="type_seimai.png" alt="精米" width="90">
+      <!-- 画像なら：<img src="assets/machine.png" alt=""> -->
+   
+    </div>
+
+<div id="seimaitx" class="seimaitx">
+  <img src="text_seimai.png" alt="精米についての解説" >
+</div>
+
+
+  
+
+<section id="trigger" class="trigger"></section>
+
+
+
+<div class="spacer"></div>
+
+
+
+
+  <!-- 画面全体に米を降らせるレイヤー（追加） -->
+    <div id="shower" aria-hidden="true"></div>
+
+    
+
+    <div class="shower" aria-hidden="true" id="shower"></div>
+
+<svg width="0" height="0" style="position:absolute">
+     <defs>
+        <symbol id="riceSymbol" viewBox="0 0 33.38 49.5">
+          <path d="M16.69,0c-.55,0-1.1.04-1.64.12-1.1.16-1.85,1.14-1.76,2.24.22,2.62-1.14,
+           5.77-3.8,8.18-1.99,1.8-4.31,2.84-6.44,3.05-.82.08-1.5.68-1.73,1.47-.85,2.97-1.33,
+           6.25-1.33,9.69,0,13.67,7.47,24.75,16.69,24.75s16.69-11.08,16.69-24.75S25.91,0,16.69,0Z"
+            fill="#d8d441"/>
+         </symbol>
+      </defs>
+    </svg>
+
+    <!-- ✅ Load order: GSAP → ScrollTrigger → your JS -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="riceshower_refactor_v2.js"></script>
+  </main>
+</body>
+</html>
